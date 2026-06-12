@@ -1,0 +1,6 @@
+metric,baseline,optimized
+total_energy,85.5,87.0
+estimated_cost,22.650000000000002,19.725
+comfort_violation_hours,2.0,2.0
+max_indoor_temperature,26.0,26.0
+min_indoor_temperature,24.320235270880712,22.428599828406853
